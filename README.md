@@ -1,8 +1,8 @@
 # Loan Default Prediction
 
 ## Project Overview
-This project is using machine learning to predict whether a credit card customer is likely to default on their payment in the following month.
-The project will analyze historical customer data, identify factors associated with payment default, and develop classification models that can help improve credit risk assessment.
+The project used machine learning to predict whether a credit card customer is likely to default on their payment in the following month.
+The project analyzed historical customer data, identified factors associated with payment default, and developed classification models that could help improve credit risk assessment.
 
 ## Problem Statement
 Financial institutions face the risk of customers failing to make their required credit card payments.
@@ -15,19 +15,20 @@ The main objectives are to:
 - Perform data cleaning and exploratory data analysis (EDA).
 - Build classification models to predict customer default.
 -  Evaluate, analyse and compare the performance of the models.
--  Identify important features involving and  influences predictions.
+-  Identify important features involving and influencing predictions.
 -  Provide recommendations for improving credit risk assessment.
 
 ## Dataset  
-The project uses the Default of Credit Card Clients dataset from the UCI Machine Learning Repository.
+The project used the Default of Credit Card Clients dataset from the UCI Machine Learning Repository.
 Dataset source: https://archive.ics.uci.edu/dataset/350/default+of+credit+card+clients
-The dataset contains information about credit card customers, including demographic information, credit limits, repayment history, bill amounts, payment amounts, and payment default status.
+The dataset contained information about credit card customers, including demographic information, credit limits, repayment history, bill amounts, payment amounts, and payment default status for 30,000 customers
 The target variable is "default.payment.next.month".
 0 – No default.
 1 – Default.
+The dataset was inspected for missing values and duplicate records. None were found. 
 
 ## Tools 
-The project will use:
+The project made use of:
 - Python
 - Google Colab / Jupyter Notebook
 - Pandas
@@ -38,22 +39,77 @@ The project will use:
 - GitHub
 
 ## Machine Learning Models
-The following classification algorithms will be developed and compared:
+The following classification algorithms were developed and compared:
 1. Logistic Regression
 2. Random Forest Classifier
-Model evaluation will include precision, recall, F1-score, and confusion matrices.
+Model evaluation included precision, recall, F1-score, and confusion matrices.
 
 ## Project Workflow
-- Dataset collection and understanding.
-- Data cleaning and preprocessing.
-- Exploratory Data Analysis (EDA).
-- Model development.
-- Model evaluation and comparison.
-- Feature importance analysis.
-- Business recommendations and final reporting.
+1. Data Preparation
+  - Loaded and inspected the dataset
+  - Checked for missing values and duplicates
+  - Excluded the ID column from modelling.
+  - Seperated the features and target variables
+  - Split the data into 80% training and 20% testing sets.
+    
+2. Exploratory Data Analysis (EDA)
+   The analysis explored:
+   - Distribution of default and non-default customers.
+   - Default rates across repayment status categories.
+   - Six-month repayment delay trends.
+   - Credit limit distribution by default status.
+   - Credit utilization by default status.
+     
+3. Model Development
+   Two classification algorithms were developed:
+   **a. Logistic Regression**
+   - Used as a baseline classification model.
+   - Input features were standardised before training.
+  
+   **b. Random Forest**
+   - Built using 200 decision trees
+   - Balanced class weights were applied to address the target imbalance.
+     
+4. Model evaluation and comparison.
+   Both model were evaluated using:
+   - Accuracy
+   - Precision
+   - Recall
+   - F1-score
+   - Confusion Matrix
+  
+  # Model Result
+  Evaluation Metric	  Logistic     Regression	Random Forest
+  Accuracy	          80.77%	      81.33%
+  Precision  	        68.68%	      64.72%
+  Recall	            23.96%	      34.29%
+  F1-score	          35.53%	      44.83%
+
+ precision, recall and F1-score are reported for the default class(class 1).
+
+Random Forest achieved recall and F1-score, identifying more actual defaulters than logistic Regression. it was therefore selected as the preferred model for this project.
+
+  ## Key Findings
+- Approximately 22.12% of customers in the dataset defaulted, while 77.88% did not.
+- Recent repayment behaviour was strongly associated with default.
+- Customer who eventually defaulted generally showed higher repayment delays.
+- Defaulters had a higher median credit utilisation
+- PAY_0 (recent repayment status) was the most important feature in the Random Forest Model.
+Other important features included credit limit, age, bill amount and payment amounts.
+
+## Recommendations
+- Strengthen monitoring of customers with repeated repayment delays.
+- Pay closer attention to customers with high credit utilisation.
+- consider multiple customer characteristics when assessing credit risk.
+- Further improve and validate predictive models before practical deployment.
+
+## Project Limitations
+Although Random Forest performed better in identifying defaulters, it still missed some actual defaulters. Further model improvement, evaluation and validation are necessary before the model before the model can be considered for real-world credit decisions.
+
+The findings show associations between customers characteristics and payment default; they do not establish causation.
 
 ## Project Structure
-The repository will contain:
+The repository contains:
 - README.md - Project introduction and documentation.
 - Loan_default_prediction.ipynb - Main analysis and machine learning notebook
 - Requirements.txt- Python libraries required for the project.
@@ -68,7 +124,10 @@ The project is being carried out collaboratively as part of a group Data Science
 - Abdulsamad Adeleye (@abdulsamadadeleye)
 - Amah Excellence (@amahexcellence-source)
 - Emmanuel Atem (@Agbatemma)
+- Olabode Timilehin
+- Usman Wasiu
+- David Laaki
 
 ## Project Status
-Status: In Progress
+This project was completed collaboratively as part of the Techcrush Data Science programme.
 This project is being developed as a group Data Science capstone project. Findings, analysis, model results, and recommendations will be added as the project progresses.
