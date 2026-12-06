@@ -79,11 +79,12 @@ Model evaluation included precision, recall, F1-score, and confusion matrices.
    - Confusion Matrix
   
   # Model Result
-  Evaluation Metric	  Logistic     Regression	Random Forest
-  Accuracy	          80.77%	      81.33%
-  Precision  	        68.68%	      64.72%
-  Recall	            23.96%	      34.29%
-  F1-score	          35.53%	      44.83%
+  |Evaluation Metric | Logistic Regression | Random Forest
+  |--- |---:|---:|
+  | Accuracy | 80.77% | 81.33%
+  | Precision | 68.68% | 64.72%
+  | Recall | 23.96% | 34.29%
+  | F1-score | 35.53% | 44.83%
 
  precision, recall and F1-score are reported for the default class(class 1).
 
