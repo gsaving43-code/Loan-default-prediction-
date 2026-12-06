@@ -130,4 +130,3 @@ The project is being carried out collaboratively as part of a group Data Science
 
 ## Project Status
 This project was completed collaboratively as part of the Techcrush Data Science programme.
-This project is being developed as a group Data Science capstone project. Findings, analysis, model results, and recommendations will be added as the project progresses.
