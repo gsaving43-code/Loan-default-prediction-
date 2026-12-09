@@ -88,6 +88,11 @@ Model evaluation included precision, recall, F1-score, and confusion matrices.
 
  precision, recall and F1-score are reported for the default class(class 1).
 
+The final Random Forest model was retrained on the full trainig set and evaluated on the held_out test dataset. it achieved the following results:
+- Accuracy: 78.57%
+- Precision: 51.47%
+- Recall: 54.26%
+- F1_score: 52.82%
 Random Forest achieved recall and F1-score, identifying more actual defaulters than logistic Regression. it was therefore selected as the preferred model for this project.
 
   ## Key Findings
