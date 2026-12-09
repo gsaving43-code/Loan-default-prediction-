@@ -93,6 +93,7 @@ The final Random Forest model was retrained on the full trainig set and evaluate
 - Precision: 51.47%
 - Recall: 54.26%
 - F1_score: 52.82%
+
 Random Forest achieved recall and F1-score, identifying more actual defaulters than logistic Regression. it was therefore selected as the preferred model for this project.
 
   ## Key Findings
@@ -121,27 +122,27 @@ The repository contains:
 - Requirements.txt- Python libraries required for the project.
 - Reports- Project report and presentation materials.
 
-## How to Run the Project
-# Prerequisites
+# How to Run the Project
+## Prerequisites
 To run this project, you will need:
 - Python 3.x
 - Anaconda Navigator or Jupyter Notebook or google colab
 - Git (optional, for cloning the repository
-# 1. Clone or Download the Repository
+## 1. Clone or Download the Repository
 Clone the repository using:
 git clone
 https://github.com/gsaving43-code/loan-default-prediction.git
 Alternatively,download the repository as a zip file from Github and extract it to your computer.
-# 2. Download the Dataset
+## 2. Download the Dataset
 The dataset is provided through an external download link in this README. Download the dataset before running the notebook. Ensure that the dataset is accesible at the file location expected by the notebook.
-# 3. Install Dependencies
+## 3. Install Dependencies
 Open Anaconda prompt or terminal, navigate to the project directory, and install the required python libraries:
 pip install -r requirements.txt
-# 4. Open the Project Noteboob
+## 4. Open the Project Notebook
 Launch Jupyter Notebook or Jupyterlab and navigate to the project directory.
 open:
 notebooks/Main_Credit_Card_Default_Prediction.ipynb
-# 5. Run the Notebook
+## 5. Run the Notebook
 Run the notebook cell sequentially, from the beginning to the end, to produce the projects data exploration, preprocessing, model development, evaluation and findings.
 
 Note: Ensure that the dataset is downloaded and its file path is correctly specified before executing the notebook.
