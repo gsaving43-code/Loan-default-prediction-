@@ -137,11 +137,15 @@ Alternatively,download the repository as a zip file from Github and extract it t
 The dataset is provided through an external download link in this README. Download the dataset before running the notebook. Ensure that the dataset is accesible at the file location expected by the notebook.
 ## 3. Install Dependencies
 Open Anaconda prompt or terminal, navigate to the project directory, and install the required python libraries:
+'''bash
 pip install -r requirements.txt
+'''
 ## 4. Open the Project Notebook
 Launch Jupyter Notebook or Jupyterlab and navigate to the project directory.
 open:
+'''bash
 notebooks/Main_Credit_Card_Default_Prediction.ipynb
+'''
 ## 5. Run the Notebook
 Run the notebook cell sequentially, from the beginning to the end, to produce the projects data exploration, preprocessing, model development, evaluation and findings.
 
